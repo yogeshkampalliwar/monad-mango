@@ -1,0 +1,30 @@
+body {
+  font-family: sans-serif;
+  background: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+.container {
+  background: white;
+  padding: 20px 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.swap-box, .pool-box {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #fafafa;
+}
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #ffb703;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+}
+button:hover { background: #fb8500; }
